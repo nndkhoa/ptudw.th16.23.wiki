@@ -1,0 +1,2 @@
+- Phân hệ độc giả vãng lai - `guest`
+- Phân hệ độc giả - `subscriber`
