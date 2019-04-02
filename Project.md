@@ -132,9 +132,16 @@ Xây dựng ứng dụng **Báo Điện Tử TH16-News**, gồm các phân hệ 
 ### Quên mật khẩu
 - Yêu cầu xác nhận bằng email OTP
 
-## 7. Yêu cầu kỹ thuật
+## Yêu cầu
+#### Yêu cầu kỹ thuật
 - Web App **MVC**
 - Technical Stack
   - framework: `expressjs`
   - view engine: `handlebars/ejs`
   - db: `mysql/postgres/mongodb`
+
+#### Lưu ý
+- Cần có ít nhất 20 bài viết thuộc 4-5 chuyên mục, mỗi bài viết đều có đánh nhãn hợp lý, nội dung & hình ảnh đầy đủ.
+- Chỉ hoàn thành **ĐÚNG** các chức năng được yêu cầu
+  - Có thể bổ sung các hiệu ứng để tăng tính tiện dụng của từng chức năng cụ thể
+- ***Sinh viên cần upload mã nguồn lên `github` từ lúc bắt đầu thực hiện đồ án. Nhóm nào lịch sử commit/push gần như không có => 0 đ.***
