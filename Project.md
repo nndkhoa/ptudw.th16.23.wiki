@@ -1,5 +1,3 @@
-# Phát triển ứng dụng Web - TH2016/2&3
-
 Xây dựng ứng dụng **Báo Điện Tử TH16-News**, gồm các phân hệ & chức năng sau
 
 ## 1. Phân hệ độc giả vãng lai - `guest`
